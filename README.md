@@ -73,7 +73,7 @@ The lab validated that Intune-managed ASR rules were active on the endpoint and 
 
 ## Technical Documentation
 
-[View the full technical documentation (PDF)](https://github.com/guyleonchen/-Endpoint-Security-Microsoft-Defender-Attack-Surface-Reduction-ASR-/blob/main/Lab09%20Intune%20Attack%20Surface%20Reduction.pdf)
+[View the full technical documentation (PDF)](https://github.com/guyleonchen/Intune-Defender-Attack-Surface-Reduction/blob/main/Lab09%20Intune%20Attack%20Surface%20Reduction.pdf)
 
 ---
 
